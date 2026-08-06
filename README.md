@@ -32,11 +32,7 @@ Feel free to explore these projects to learn more about my work!
 
 ![](https://komarev.com/ghpvc/?username=comus3&color=blue)
 
-Here's a breakdown of the programming languages I use in my repositories and my github streaks:
 
-<a href="https://github.com/anuraghazra/github-readme-stats">
-  <img height=160 align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=comus3&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact&hide=jupyter%20notebook,Kotlin" />
-</a>
 <a href="https://github.com/DenverCoder1/github-readme-streak-stats">
   <img height=160 align="center" src="https://github-readme-streak-stats-eight.vercel.app/?user=comus3&theme=dark&hide_border=false" alt="GitHub Streak" />
 </a>
