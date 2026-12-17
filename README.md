@@ -32,6 +32,13 @@ Feel free to explore these projects to learn more about my work!
   </a>
 </p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/comus3/comus3/output/snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/comus3/comus3/output/snake.svg" alt="a snake eating my contribution graph" />
+  </picture>
+</p>
+
 <h2 align="center">LONG · LIVE · OPEN · SOVRCE</h2>
 
 <p align="center"><sub><i>Côme scripsit, anno MMXXVI</i></sub></p>
