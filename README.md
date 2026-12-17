@@ -26,4 +26,6 @@ Feel free to explore these projects to learn more about my work!
   <img height=160 align="center" src="https://github-readme-streak-stats-eight.vercel.app/?user=comus3&theme=dark&hide_border=false" alt="GitHub Streak" />
 </a>
 
-# LONG LIVE OPEN SOURCE
+<h2 align="center">LONG · LIVE · OPEN · SOVRCE</h2>
+
+<p align="center"><sub><i>Côme scripsit, anno MMXXVI</i></sub></p>
