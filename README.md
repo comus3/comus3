@@ -2,6 +2,8 @@
 
 I'm Côme Plantin-Carrenard, a 24 000-year-old human with a master in Electronics and Computer Science. These days I mostly write Linux desktop tools in C, on Arch with Hyprland.
 
+I also package what I make. Today that means my own signed [pacman](https://github.com/comus3/arch-repo) and [apt](https://github.com/comus3/apt-repo) repositories. The goal is the official ones: I'm working on getting tapebox into Debian, and Arch after that.
+
 ## Favorite Projects
 
 Here are a few of my favorite projects:
@@ -20,11 +22,15 @@ Feel free to explore these projects to learn more about my work!
 
 ## Github Stats
 
-![](https://komarev.com/ghpvc/?username=comus3&color=blue)
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=comus3&color=blue" alt="profile views" />
+</p>
 
-<a href="https://github.com/DenverCoder1/github-readme-streak-stats">
-  <img height=160 align="center" src="https://github-readme-streak-stats-eight.vercel.app/?user=comus3&theme=dark&hide_border=false" alt="GitHub Streak" />
-</a>
+<p align="center">
+  <a href="https://github.com/DenverCoder1/github-readme-streak-stats">
+    <img height=160 src="https://github-readme-streak-stats-eight.vercel.app/?user=comus3&theme=dark&hide_border=false" alt="GitHub Streak" />
+  </a>
+</p>
 
 <h2 align="center">LONG · LIVE · OPEN · SOVRCE</h2>
 
